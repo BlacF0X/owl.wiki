@@ -1,5 +1,7 @@
 <div align="center">
 
+<br>
+
 <img src="https://project-owl.vercel.app/favicon.ico" width="50" />
 <h3>Project OwL</h3>
 <p><em>Système de surveillance environnementale connecté</em></p>
