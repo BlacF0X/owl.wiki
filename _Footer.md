@@ -1,5 +1,3 @@
----
-
 <div align="center">
 
 <img src="https://project-owl.vercel.app/favicon.ico" width="50" />
