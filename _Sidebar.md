@@ -26,7 +26,7 @@
 *   [[14. RSE]]
 
 **Livrables & Ressources**
-*   [[15. A mettre en avant]]
+*   [[15. À mettre en avant]]
 *   [[16. Manuel d'installation]]
 *   [[17. Ressources]]
 *   [[20. Vidéo et screenshots du projet]]
